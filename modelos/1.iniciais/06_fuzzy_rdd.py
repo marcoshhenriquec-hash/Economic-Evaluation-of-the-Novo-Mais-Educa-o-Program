@@ -39,8 +39,9 @@ print("Observações na janela:", len(df_local))
 # 4. DEFINIR VARIÁVEIS
 # -------------+-+-+------------------
 
-# 🔴 VOCÊ PRECISA AJUSTAR ISSO:
-Y = 'QT_MAT_FUND'   # outcome (trocar depois)
+# Teste inicial: usa matrículas como resultado, não o IDEB.
+# O modelo final está em modelos/4.final_2sls.
+Y = 'QT_MAT_FUND'   # outcome deste teste
 D = 'tratamento_real'  # variável de tratamento (ex: participação PNME)
 Z = 'corte_50'      # instrumento
 
